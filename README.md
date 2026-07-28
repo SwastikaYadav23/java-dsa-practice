@@ -5,10 +5,12 @@ This repository contains my daily practice of Data Structures and Algorithms usi
 
 ## 📂 Folder Structure
 
-- a_basics → Conditionals, loops, patterns, input/output
-- b_arrays → Array operations and problems
-- c_strings → String manipulation problems
-- d_linearsearchs → Searching techniques
+- a_basics -> Java basics (conditionals, loops, input/output)
+- aa_patterns -> Pattern printing programs
+- b_arrays -> Array operations and practice problems
+- c_strings -> String manipulation
+- d_linearsearchs -> Linear search algorithms
+- e_Recursion -> Recursion fundamentals
 
 
 ## 🎯 Goal
